@@ -1,4 +1,4 @@
-# Legal Files Python-Batch-EML-to-PDF-Converter- Free open source code. Help yourselves.
+# Python-Batch-EML-to-PDF-Converter- Free open source code. Help yourselves.
  convert email eml files to PDF use as single files or batches of EML into 1 long PDF file. automatically adds attachments in chronological order.
  ### Core Architecture &amp; Capabilities
 
@@ -16,7 +16,27 @@
 4. **Sleek Modern Desktop GUI**:
   * Implements a modern dark-themed interface with folder pickers, progress bars, and multi-threaded batch execution to keep the UI smooth and responsive.
   * If you use this software, you do so at your own risk. I take absolutely no responsibility for your computer self-destructing or anything else.
+MIT License
 
+Copyright (c) 2026 J BOOTH
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
 ---
 
 ### Installation Requirements
