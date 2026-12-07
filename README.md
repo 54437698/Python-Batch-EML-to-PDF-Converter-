@@ -3,16 +3,16 @@
  ### Core Architecture &amp; Capabilities
 
 1. **Modern MIME Traversal &amp; Header Handling**:
-  * Uses `email.policy.default` to instantiate `EmailMessage`[3][5].
-  * Automatically handles character encodings and extracts all recipient metadata: **From**, **To**, **CC**, and **BCC**[3][6].
+  * Uses `email.policy.default` to instantiate `EmailMessage`.
+  * Automatically handles character encodings and extracts all recipient metadata: **From**, **To**, **CC**, and **BCC**.
   * Parses dates safely using UTC normalisation (`.astimezone(datetime.timezone.utc)`) with fallbacks against corrupt headers to ensure accurate chronological sequencing across global time zones[7].
 2. **CID Inline Image Resolution &amp; Attachments**:
-  * Identifies MIME inline image subparts with `Content-ID` headers and maps them to Base64 Data URIs (`data:image/{subtype};base64,...`)[9][10].
-  * Iterates non-text payloads via `msg.iter_attachments()`, saving attachments to disk prefixed with chronological indexes[9].
-  * Detects attached PDF files and automatically merges them directly into the chronological document stream using `pypdf.PdfMerger`[9].
+  * Identifies MIME inline image subparts with `Content-ID` headers and maps them to Base64 Data URIs (`data:image/{subtype};base64,...`).
+  * Iterates non-text payloads via `msg.iter_attachments()`, saving attachments to disk prefixed with chronological indexes.
+  * Detects attached PDF files and automatically merges them directly into the chronological document stream using `pypdf.PdfMerger`.
 3. **Platypus Vector Layout &amp; Dynamic Pagination**:
-  * Builds clean metadata header tables and formatted message bodies with ReportLab Platypus flowables[9][15].
-  * Implements a two-pass `NumberedCanvas` that intercepts canvas page builds and dynamically stamps `"Page X of Y"` across every page[9].
+  * Builds clean metadata header tables and formatted message bodies with ReportLab Platypus flowables.
+  * Implements a two-pass `NumberedCanvas` that intercepts canvas page builds and dynamically stamps `"Page X of Y"` across every page.
 4. **Sleek Modern Desktop GUI**:
   * Implements a modern dark-themed interface with folder pickers, progress bars, and multi-threaded batch execution to keep the UI smooth and responsive.
   * If you use this software, you do so at your own risk. I take absolutely no responsibility for your computer self-destructing or anything else.
