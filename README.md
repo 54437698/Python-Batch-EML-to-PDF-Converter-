@@ -1,4 +1,4 @@
-# Python-Batch-EML-to-PDF-Converter for Legal Files- Free open source code. Help yourselves.
+# Legal Files Python-Batch-EML-to-PDF-Converter- Free open source code. Help yourselves.
  convert email eml files to PDF use as single files or batches of EML into 1 long PDF file. automatically adds attachments in chronological order.
  ### Core Architecture &amp; Capabilities
 
@@ -15,6 +15,7 @@
   * Implements a two-pass `NumberedCanvas` that intercepts canvas page builds and dynamically stamps `"Page X of Y"` across every page[9].
 4. **Sleek Modern Desktop GUI**:
   * Implements a modern dark-themed interface with folder pickers, progress bars, and multi-threaded batch execution to keep the UI smooth and responsive.
+  * If you use this software, you do so at your own risk. I take absolutely no responsibility for your computer self-destructing or anything else.
 
 ---
 
