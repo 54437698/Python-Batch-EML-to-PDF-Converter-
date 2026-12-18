@@ -2,6 +2,8 @@
  Free Software to Convert email eml files to PDF use as single files or batches of EML into 1 long PDF file. automatically adds attachments in chronological order.
  ### Core Architecture &amp; Capabilities
 
+ 2 versions, 1 with AI, 1 without.
+
 1. **Modern MIME Traversal &amp; Header Handling**:
   * Uses `email.policy.default` to instantiate `EmailMessage`.
   * Automatically handles character encodings and extracts all recipient metadata: **From**, **To**, **CC**, and **BCC**.
